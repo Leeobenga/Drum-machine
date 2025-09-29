@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0
+}
+
+#main-container { 
+    padding-top: 10px;   
+    height: 100vh;
+    width: 100vw;
+    background-color: #828282
+}
+
+#container {
+    border: 5px solid orange;
+    width: 40rem;
+    height: 20rem;
+    margin: 20rem auto;
+    padding: 2rem 1rem;
+    display: flex;
+    background-color: #afafaf;
+}
+
+#pads {
+    display: flex;
+    flex-wrap: wrap;  
+    justify-content: center;
+    align-items: center;  
+    gap: 0.6rem;    
+    width: 56%;   
+}
+
+.drum {
+    height: 4.9rem;
+    width: 5.7rem;
+    border-radius: 10px;
+    background-color: #757575;
+    font-size: 1rem;
+    font-weight: 800;
+    font-family: sans-serif;
+    border: none;    
+    box-shadow: 3px 3px 6px black;
+    cursor: pointer
+}
+
+.drum:active {
+    background-color: orange;
+    transform: scale(0.95)
+}
+.drum:disabled {
+    transform: scale(0.95)
+}
+
+#controls {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: center;   
+    width: 44%;
+    padding: 1rem    
+}
+
+#power, #bank {
+    display: flex;
+    flex-direction: column;
+    font-weight: 800;
+    font-size: 1rem;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+
+.btn-container {
+    width: 3.5rem;
+    height: 1.5rem;
+    background-color: black; 
+    padding-top: 2px;   
+    border: none;
+    cursor: pointer;
+    position: relative
+}
+
+.power-btn, .bank-btn {
+    height: calc(1.5rem - 7px);
+    width: 45%;
+    background-color: blue;
+    border: none;   
+    position: absolute;
+    top: 15%;
+    left: 5%;
+    transition: left 0.3s
+}
+
+.btn-container.on .power-btn {
+    left: 1.6rem
+}
+
+#transmission {
+    width: 12rem;
+    height: 3rem;
+    background-color: #757575;
+    padding: 1rem;
+    color: black;
+    font-weight: 800;
+    font-size: 0.9rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center
+}
+
+#volume-bar {
+    margin-top: 0.7rem;
+    height: 5px;
+    width: 14rem;
+    background-color: #565656;
+    border: 1px solid black;
+    box-shadow: 4px 2px 4px black;
+    position: relative;
+}
+
+#scroll-volume{
+    width: 8px;
+    height: 1.8rem;
+    background-color: blue;
+    margin-top: -13px;
+    border-radius: 2px;
+    position: absolute;
+    left: 0;
+    cursor: pointer
+}
